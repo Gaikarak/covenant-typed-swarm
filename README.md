@@ -1,5 +1,7 @@
 # Typed Multi-Agent Swarm
 
+[![CI](https://github.com/Gaikarak/covenant-typed-swarm/actions/workflows/ci.yml/badge.svg)](https://github.com/Gaikarak/covenant-typed-swarm/actions/workflows/ci.yml)
+
 > **Part of [concord-agent-platform](https://github.com/Gaikarak/concord-agent-platform)**: this component is composed with eight others into one durable, approval-gated agent platform ([live demo](https://concord-agent-platform.onrender.com)).
 
 Researcher → Coder → Reviewer, passing **frozen, strict Pydantic objects** and never raw text. Every artifact carries the digest of the artifact it was derived from, so context drift is detected, not hoped away.
@@ -34,3 +36,8 @@ Happy path with a review loop and a 6-digest audit trail · budget exhaustion te
 ```
 pip install -r requirements.txt && python -m pytest -q
 ```
+
+## Evidence
+
+- CI runs on every push and pull request on Python 3.11 and 3.12 (lint, format check, tests); the full test log is attached to each run. Status: the badge at the top of this page.
+- [Recorded local run](docs/proof/test-run.txt) with the environment header: 8 passed in 0.14s.
